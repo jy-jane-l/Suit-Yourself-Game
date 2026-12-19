@@ -1,3 +1,6 @@
+// Suit Yourself! | Simple Game-the-Card Game [C]
+// With 3 guesses for the suit and 2 guesses for the number, can you identify the correct card from the deck?
+
 #include <stdio.h>
 #include <time.h>
 #include <stdlib.h>
